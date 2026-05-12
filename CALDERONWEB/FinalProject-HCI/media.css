@@ -1,0 +1,355 @@
+@media screen and (max-width: 900px) {  
+  :root {
+    --font-size-m: 1rem;
+    --font-size-1: 1.3rem;
+    --font-size-x1: 1.5rem;
+    --font-size-xx1: 1.8rem;
+  }
+
+  body.show-mobile-menu header::before {
+  content: "";
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  backdrop-filter: blur(5px);
+  background: rgba(0, 0, 0, 0.2);
+  }
+    
+
+
+
+  .navbar :where(#menu-close-button, #menu-open-button) {
+    display: block; 
+    font-size: var(--font-size-1);
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .navbar #menu-close-button {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    color: var(--white-color);
+  }
+
+  .navbar #menu-open-button {
+    color: var(--white-color);
+  }
+
+.navbar .nav-menu {
+  display: block;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+  background: linear-gradient(145deg, #6b3e26, #3b1f12);
+  box-shadow: inset 0 2px 6px rgba(255,255,255,0.15),
+              0 10px 25px rgba(0,0,0,0.4);
+}
+  body.show-mobile-menu .navbar .nav-menu {
+    left: 0;
+  }
+
+  .navbar .nav-menu {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--font-size-1);
+  align-items: center;
+  gap: 40px; /* ✅ clean spacing between links */
+}
+
+
+  .cart-icon {
+    position: absolute;
+    top: 20px;
+    right: 70px; /* adjust if you have hamburger menu */
+    z-index: 1000;
+  }
+
+  .cart-icon img {
+    width: 26px;
+  }
+
+  #cart-count {
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    top: -5px;
+    right: -5px;
+  }
+    
+ .cart-icon img {
+  width: 25px;
+  height: 25px;
+  transition: 0.3s ease;
+}
+
+
+.cart-icon:hover img {
+  /* gold color #EDBE01 */
+  filter: brightness(0) saturate(100%) invert(78%) sepia(83%) saturate(900%) hue-rotate(5deg);
+  transform: scale(1.1);
+}
+
+ .hero-section .section-content {
+   gap: 50px;
+   text-align: center;
+   padding: 30px 20px 20px  ;
+   flex-direction: column-reverse;
+   justify-content: center;
+
+
+ }
+
+ .hero-section .hero-details :is(.subtitle, .description), .about-section .about-details   {
+  max-width: 80%;
+  font-size: var(--font-size-n);
+ }
+
+ .about-details .description {
+    width: 100%;          /* full width on mobile */
+    max-width: 100%;      
+    height: auto;         /* let content decide height */
+    padding: 15px;        /* slightly smaller padding */
+    font-size: 12px;      /* adjust text size */
+    border-radius: 15px;
+    overflow-y: visible;  /* remove scroll if not needed */
+  }
+
+  .hero-section .hero-details .button {
+     justify-content: center;
+
+  }
+
+ 
+ .hero-section .hero-image-wrapper{
+   max-width: 220px;
+   margin-top: 0;
+
+ }
+
+.about-section .section-content {
+   gap: 50px;
+   text-align: center;
+   padding: 30px 20px 20px  ;
+   flex-direction: column-reverse;
+   justify-content: center;
+}
+
+
+ .about-section .about-image-wrapper .about-image {
+  width: 100%;
+  height: 100%;
+  max-width: 250px;
+  aspect-ratio: 1;
+ }
+ 
+.about-section .about-image-wrapper{
+   max-width: 220px;
+   margin-top: 0;
+
+ }
+
+
+   .about-details .description {
+    width: 100%;          /* full width on mobile */
+    max-width: 100%;
+    height: 200px;        /* smaller scroll box */
+    padding: 15px;
+
+    font-size: 14px;      /* readable text */
+    line-height: 1.6;
+
+    overflow-y: auto;     /* keep scrolling */
+    -webkit-overflow-scrolling: touch; /* smooth scroll on phones */
+  }
+
+
+   .social-link-list {
+     display: flex;
+     gap: 15px;
+     justify-content: center;
+}
+  
+.navbar .nav-menu {
+  position: fixed;
+  left: -100%;   /* hidden by default */
+  top: 0;
+
+  width: 300px;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  padding-top: 100px;
+
+  background: linear-gradient(145deg, #6b3e26, #3b1f12);
+
+  z-index: 9999;
+
+  /* 🔥 smooth animation */
+  transition: left 0.4s ease;
+}
+
+   
+}
+
+
+ /* 📱 TABLETS & SMALL SCREENS */
+@media screen and (max-width: 768px) {
+
+  .hero-section .hero-details {
+    text-align: center;
+    padding: 0 15px;
+  }
+
+  .hero-section .hero-details .subtitle {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .hero-section .hero-details .title {
+    font-size: 42px; /* big but fits mobile */
+    line-height: 1.2;
+  }
+
+  .hero-section .hero-details .highlight {
+    font-size: 42px;
+  }
+
+  .hero-section .hero-details .description {
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .hero-section .hero-details {
+  text-align: center;
+  padding: 0 15px;
+  max-width: 500px;   /* keeps text nicely centered */
+  margin: 0 auto;     /* centers the whole block */
+}
+
+/* Align ALL text elements cleanly */
+.hero-section .hero-details .subtitle,
+.hero-section .hero-details .title,
+.hero-section .hero-details .description {
+  margin-left: auto;
+  margin-right: auto;
+}
+} 
+
+/* 📱 SMALL PHONES */
+@media screen and (max-width: 360px) {
+
+  .hero-section .hero-details .subtitle {
+    font-size: 11px;
+  }
+
+  .hero-section .hero-details .title {
+    font-size: 32px;
+  }
+
+  .hero-section .hero-details .highlight {
+    font-size: 32px;
+  }
+
+  .hero-section .hero-details .description {
+    font-size: 12px;
+  }
+}
+
+/* BENEFITS */
+@media (max-width: 768px) {
+
+  .snap-container {
+    height: auto;
+    overflow: visible;
+  }
+
+  .snap-section {
+    height: auto;
+    margin-bottom: 40px;
+  }
+
+  .content,
+  .content.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content img {
+    width: 60%;
+  }
+
+  /* ✅ TEXT RESIZE */
+  .content h2 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .content p {
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 0 10px; /* prevents text touching edges */
+  }
+}
+
+/* 📱 TABLETS */
+@media screen and (max-width: 1024px) {
+  .benefits-section .title {
+    font-size: 90px;
+  }
+
+  .benefits-section .highlight {
+    font-size: 90px;
+  }
+}
+
+/* 📱 SMALL TABLETS / LARGE PHONES */
+@media screen and (max-width: 768px) {
+  .snap-section.title-section {
+    padding: 60px 20px;
+  }
+
+  .benefits-section .title {
+    font-size: 60px;
+    text-align: center;
+  }
+
+  .benefits-section .highlight {
+    font-size: 60px;
+  }
+
+  .section-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* 📱 SMALL PHONES */
+@media screen and (max-width: 480px) {
+  .benefits-section .title {
+    font-size: 40px;
+  }
+
+  .benefits-section .highlight {
+    font-size: 40px;
+  }
+
+  .snap-section.title-section {
+    padding: 40px 10px;
+  }
+}
